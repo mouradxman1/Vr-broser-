@@ -1,0 +1,9 @@
+# إنشاء هيكل المشروع
+mkdir -p app/src/main/java/com/vr/browser/ui/browser
+mkdir -p app/src/main/java/com/vr/browser/ui/vr
+mkdir -p app/src/main/java/com/vr/browser/data
+mkdir -p app/src/main/res/layout
+mkdir -p app/src/main/res/drawable
+mkdir -p app/src/main/res/values
+mkdir -p app/src/main/res/menu
+mkdir -p app/src/main/assets/shaders
